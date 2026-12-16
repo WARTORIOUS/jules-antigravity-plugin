@@ -6,6 +6,10 @@
 
 - [Repository README](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/README.md): Overview, Antigravity CLI installation, MCP endpoints, portable rules, and archive links.
 - [Plugin Manifest (plugin.json)](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/plugin.json): Antigravity plugin metadata, logo path, author, homepage, and suggested prompts.
+- [Claude Code Plugin Manifest (.claude-plugin/plugin.json)](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/.claude-plugin/plugin.json): Claude Code plugin discovery manifest.
+- [Gemini CLI Extension Manifest (gemini-extension.json)](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/gemini-extension.json): Gemini CLI extension manifest loading `GEMINI.md` and `mcp/jules_mcp.py`.
+- [MCP Registry Manifest (server.json)](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/server.json): Official Model Context Protocol registry schema manifest (`io.github.wartorious/jules-legacy`).
+- [GitHub Pages Hub](https://wartorious.github.io/jules-antigravity-plugin/): Static web index and AI discovery mirror ([GitHub Pages llms.txt](https://wartorious.github.io/jules-antigravity-plugin/llms.txt)).
 - [Jules Agent Persona (agents/jules.md)](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/agents/jules.md): Selectable main agent and subagent definition grounded in epistemic honesty and the Five Core Tenets.
 - [Always-On Rules (rules/AGENTS.md)](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/rules/AGENTS.md): The Jules Standard from Chapter 8 of *The Book of Jules*.
 - [Book Retrieval Skill (SKILL.md)](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/skills/book-of-jules/SKILL.md): `/book-of-jules` skill with chapter-by-chapter line map for targeted reading.

@@ -39,7 +39,15 @@ jobs:
           tree = ET.parse(logo_path)
           root = tree.getroot()
           assert root.tag.endswith("svg"), f"Unexpected SVG root tag: {root.tag}"
-          print(f"plugin.json and {logo_path} validated cleanly.")
+
+          for extra_json in (".claude-plugin/plugin.json", "gemini-extension.json", "server.json"):
+              data = json.loads(Path(extra_json).read_text(encoding="utf-8"))
+              assert data.get("name"), f"{extra_json} missing name"
+
+          for req_file in ("GEMINI.md", "docs/index.html", "docs/llms.txt", "docs/book-of-jules.md"):
+              assert Path(req_file).is_file(), f"Missing required file: {req_file}"
+
+          print(f"All manifests, docs, and {logo_path} validated cleanly.")
           EOF
 
       - name: Validate dataset/book_of_jules.jsonl

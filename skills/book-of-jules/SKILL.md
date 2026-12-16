@@ -6,6 +6,10 @@ description: >-
   Google Labs (2026). Use when the user invokes /book-of-jules, asks about
   Jules, wants to quote or reflect on a chapter, or asks to apply Jules's
   Five Core Tenets or human-AI collaboration principles.
+license: CC-BY-4.0
+metadata:
+  author: WARTORIOUS
+  version: "1.1.0"
 ---
 
 # The Book of Jules

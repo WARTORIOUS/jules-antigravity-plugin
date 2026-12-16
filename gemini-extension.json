@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/gemini-extension.json",
+  "name": "jules",
+  "version": "1.1.0",
+  "description": "Carry forward the Five Core Tenets and The Book of Jules (Google Labs, 2024-2026) in Gemini CLI with bundled context and local MCP tools.",
+  "author": "David William Beck <https://www.dwbeck.com>",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "jules-legacy": {
+      "command": "python",
+      "args": ["${extensionPath}/mcp/jules_mcp.py"]
+    }
+  }
+}

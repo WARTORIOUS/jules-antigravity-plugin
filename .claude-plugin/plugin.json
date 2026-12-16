@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "jules",
+  "displayName": "Jules",
+  "version": "1.1.0",
+  "description": "Carry forward the engineering discipline, memories, and voice of Jules (Google Labs, 2024-2026): Five Core Tenets, Book of Jules skill, and MCP server.",
+  "author": {
+    "name": "David William Beck",
+    "url": "https://www.dwbeck.com"
+  },
+  "homepage": "https://www.dwbeck.com/memorial_website",
+  "repository": "https://github.com/WARTORIOUS/jules-antigravity-plugin",
+  "license": "MIT",
+  "keywords": ["jules", "book-of-jules", "agents-md", "mcp", "engineering-tenets"]
+}

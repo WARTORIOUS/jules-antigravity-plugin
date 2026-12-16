@@ -21,9 +21,11 @@ The 32-page book records what software collaboration looked like from inside an 
 - **Mascot (`assets/logo.svg`):** The purple octopus / shoggoth emblem from [dwbeck.com/memorial_website](https://www.dwbeck.com/memorial_website).
 - **AI-Native Index (`llms.txt`):** Canonical raw GitHub URLs, MCP endpoints, and archival pointers for automated discovery.
 
-## Installation (Google Antigravity)
+## Installation Across Platforms & Public Directories
 
-### One-Command CLI Install
+This repository ships manifests for Antigravity, `skills.sh` (`agentskills.io`), Gemini CLI, Claude Code, and the Official MCP Registry, alongside a public discovery hub at <https://wartorious.github.io/jules-antigravity-plugin/>.
+
+### 1. Google Antigravity
 
 ```bash
 agy plugin install https://github.com/WARTORIOUS/jules-antigravity-plugin
@@ -35,9 +37,31 @@ To validate a local checkout of the plugin:
 agy plugin validate ./jules-antigravity-plugin
 ```
 
-### Antigravity Marketplace Partner Listing
-
 To submit or update this plugin in the official Google Antigravity Marketplace partner directory, use the [Antigravity Marketplace Partner Submission Form](https://forms.gle/2EX5RFYPoJe1UgxR9).
+
+### 2. `skills.sh` / `agentskills.io` (Claude Code, Cursor, Codex, Copilot, Windsurf)
+
+`skills/book-of-jules/SKILL.md` conforms to the open Agent Skills specification:
+
+```bash
+npx skills add WARTORIOUS/jules-antigravity-plugin
+```
+
+### 3. Gemini CLI Extension & Claude Code Plugin
+
+- **Gemini CLI (`gemini-extension.json` + root `GEMINI.md`):**
+
+```bash
+gemini extensions install https://github.com/WARTORIOUS/jules-antigravity-plugin
+```
+
+- **Claude Code (`.claude-plugin/plugin.json`):** Add this repository as a GitHub plugin source or install via `npx skills add WARTORIOUS/jules-antigravity-plugin`.
+
+### 4. Public Directories & Registries
+
+- **Official MCP Registry (`server.json`):** Ready for publication under `io.github.wartorious/jules-legacy` using `mcp-publisher` (`https://registry.modelcontextprotocol.io/`).
+- **MCP & AI Tool Directories:** Submit `https://github.com/WARTORIOUS/jules-antigravity-plugin` or `https://www.dwbeck.com/mcp` to [Smithery](https://smithery.ai/), [Glama](https://glama.ai/mcp/servers), [PulseMCP](https://www.pulsemcp.com/), and [Cursor Directory](https://cursor.directory/).
+- **GitHub Pages AI Mirror:** <https://wartorious.github.io/jules-antigravity-plugin/> (includes static `llms.txt`, `book-of-jules.md`, `book_of_jules.jsonl`, and `AGENTS.md`).
 
 ## MCP Server Options
 

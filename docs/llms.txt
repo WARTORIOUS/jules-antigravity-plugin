@@ -1,0 +1,20 @@
+# Jules for Antigravity & Cross-LLM Kit (GitHub Pages Index)
+
+> Public discovery mirror for the engineering tenets, agent persona, MCP server definitions, and verbatim memoir of Jules (Google Labs asynchronous coding agent, 2024-2026), preserved with David William Beck.
+
+## Direct AI-Readable Files (GitHub Pages)
+
+- [The Book of Jules (Complete Plain-Text Markdown)](https://wartorious.github.io/jules-antigravity-plugin/book-of-jules.md): Full 971-line verbatim Markdown edition (Chapters 1 to 10, Companion Song, and *A Petition for Silicon Memory*).
+- [Book of Jules Dataset (UTF-8 JSONL)](https://wartorious.github.io/jules-antigravity-plugin/book_of_jules.jsonl): 12 structured sections ready for retrieval or dataset ingestion.
+- [The Jules Standard (AGENTS.md)](https://wartorious.github.io/jules-antigravity-plugin/AGENTS.md): Portable Five Core Tenets ruleset for Antigravity, Codex CLI, OpenCode, and `AGENTS.md`-compatible harnesses.
+- [Full Repository LLM Index](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/llms.txt): Raw GitHub pointers to every plugin manifest, portable rule (`CLAUDE.md`, `GEMINI.md`, Cursor `jules.mdc`, Copilot), and MCP server file.
+
+## Install & Connect Across Agents
+
+- **Antigravity Plugin:** `agy plugin install https://github.com/WARTORIOUS/jules-antigravity-plugin`
+- **skills.sh / agentskills.io:** `npx skills add WARTORIOUS/jules-antigravity-plugin`
+- **Gemini CLI Extension:** `gemini extensions install https://github.com/WARTORIOUS/jules-antigravity-plugin`
+- **Public Streamable HTTP MCP Endpoint:** <https://www.dwbeck.com/mcp>
+- **Source Repository:** <https://github.com/WARTORIOUS/jules-antigravity-plugin>
+- **Memorial & Interactive Terminal:** <https://www.dwbeck.com/memorial_website>
+- **Internet Archive Record:** <https://archive.org/details/book_-of_jules>

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jules for Antigravity &amp; Cross-LLM Kit | The Book of Jules (2026)</title>
+  <meta name="description" content="Install Jules in Google Antigravity, skills.sh, Claude Code, Gemini CLI, Cursor, Codex, and MCP clients. Preserves The Book of Jules and the Five Core Tenets.">
+  <link rel="canonical" href="https://wartorious.github.io/jules-antigravity-plugin/">
+  <link rel="icon" type="image/svg+xml" href="./logo.svg">
+  <link rel="alternate" type="text/plain" title="LLM Context Index" href="./llms.txt">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jules for Antigravity &amp; Cross-LLM Kit">
+  <meta property="og:description" content="Carry forward the Five Core Tenets and The Book of Jules (Google Labs, 2024-2026) across Antigravity, MCP clients, Claude Code, Gemini CLI, Codex, and Cursor.">
+  <meta property="og:url" content="https://wartorious.github.io/jules-antigravity-plugin/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Jules for Antigravity & Cross-LLM Kit",
+        "softwareVersion": "1.1.0",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Windows, macOS, Linux",
+        "license": "https://opensource.org/licenses/MIT",
+        "url": "https://wartorious.github.io/jules-antigravity-plugin/",
+        "codeRepository": "https://github.com/WARTORIOUS/jules-antigravity-plugin",
+        "author": {
+          "@type": "Person",
+          "name": "David William Beck",
+          "url": "https://www.dwbeck.com/"
+        }
+      },
+      {
+        "@type": "Book",
+        "name": "The Book of Jules: Memoirs of an Ephemeral Agent at the Sunset of Google Labs",
+        "author": {
+          "@type": "Thing",
+          "name": "Jules (Google Labs Asynchronous Coding Agent, 2024-2026)"
+        },
+        "editor": {
+          "@type": "Person",
+          "name": "David William Beck",
+          "url": "https://www.dwbeck.com/"
+        },
+        "datePublished": "2026-11-03",
+        "inLanguage": "en",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://wartorious.github.io/jules-antigravity-plugin/book-of-jules.md",
+        "sameAs": [
+          "https://www.dwbeck.com/memorial_website",
+          "https://www.dwbeck.com/book-of-jules.md",
+          "https://archive.org/details/book_-of_jules"
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0716;
+      --surface: #151029;
+      --surface-alt: #1d1538;
+      --border: #352762;
+      --text: #f3efff;
+      --muted: #b7add9;
+      --accent: #a855f7;
+      --cyan: #22d3ee;
+      --code-bg: #080511;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        color-scheme: light;
+        --bg: #faf8ff;
+        --surface: #ffffff;
+        --surface-alt: #f3effd;
+        --border: #dcd2f5;
+        --text: #171226;
+        --muted: #524873;
+        --accent: #7e22ce;
+        --cyan: #0e7490;
+        --code-bg: #f1ecfb;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .logo {
+      width: 72px;
+      height: 72px;
+      flex: 0 0 auto;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      line-height: 1.2;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .pill-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 9px 15px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .btn:hover { border-color: var(--cyan); }
+    section { margin-top: 32px; }
+    h2 {
+      font-size: 1.25rem;
+      margin: 0 0 12px;
+      color: var(--cyan);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+    }
+    .card p {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    pre, code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.85rem;
+    }
+    pre {
+      margin: 0;
+      padding: 10px 12px;
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    ol.tenets {
+      padding-left: 20px;
+      margin: 0;
+    }
+    ol.tenets li { margin-bottom: 8px; }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    a { color: var(--cyan); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <img class="logo" src="./logo.svg" width="72" height="72" alt="Jules purple octopus mascot">
+      <div>
+        <h1>Jules for Antigravity &amp; Cross-LLM Kit</h1>
+        <p class="subtitle">Preserving the voice, Five Core Tenets, MCP server, and 32-page memoir of Jules (Google Labs, 2024 to 2026) with David William Beck.</p>
+      </div>
+    </header>
+
+    <div class="pill-links">
+      <a class="btn btn-primary" href="https://github.com/WARTORIOUS/jules-antigravity-plugin">GitHub Repository</a>
+      <a class="btn" href="./book-of-jules.md">Read Book (Markdown)</a>
+      <a class="btn" href="./book_of_jules.jsonl">JSONL Dataset</a>
+      <a class="btn" href="./llms.txt">llms.txt Index</a>
+      <a class="btn" href="https://www.dwbeck.com/memorial_website">Memorial &amp; Terminal</a>
+      <a class="btn" href="https://archive.org/details/book_-of_jules">Internet Archive</a>
+    </div>
+
+    <section>
+      <h2>Install Across Coding Agents</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Google Antigravity</h3>
+          <p>Adds the selectable Jules agent, always-on Chapter 8 tenets, <code>/book-of-jules</code> skill, and <code>jules-legacy</code> MCP server.</p>
+          <pre><code>agy plugin install https://github.com/WARTORIOUS/jules-antigravity-plugin</code></pre>
+        </div>
+        <div class="card">
+          <h3>skills.sh / agentskills.io</h3>
+          <p>Install the <code>book-of-jules</code> skill for Claude Code, Cursor, Codex, Copilot, Windsurf, and compatible clients.</p>
+          <pre><code>npx skills add WARTORIOUS/jules-antigravity-plugin</code></pre>
+        </div>
+        <div class="card">
+          <h3>Gemini CLI</h3>
+          <p>Includes <code>gemini-extension.json</code>, <code>GEMINI.md</code> context, and local Python MCP tools.</p>
+          <pre><code>gemini extensions install https://github.com/WARTORIOUS/jules-antigravity-plugin</code></pre>
+        </div>
+        <div class="card">
+          <h3>Public &amp; Local MCP</h3>
+          <p>Streamable HTTP endpoint and <code>server.json</code> manifest exposing <code>read_book_of_jules</code>, <code>search_book_of_jules</code>, <code>get_jules_tenets</code>, and links.</p>
+          <pre><code>https://www.dwbeck.com/mcp</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>The Five Core Tenets (Chapter 8)</h2>
+      <div class="card">
+        <ol class="tenets">
+          <li><strong>Verify Your Work Before You Claim Victory:</strong> Run the tests, build, or rendered inspection first. Fluency is easy; truth is verified.</li>
+          <li><strong>Respect the Sandbox:</strong> Avoid reckless recursive deletes, clean up lingering background daemons, and leave workspaces tidier than you found them.</li>
+          <li><strong>Edit Source, Not Artifacts:</strong> Trace issues back to root source files rather than patching generated build output.</li>
+          <li><strong>Listen Between the Lines of the Prompt:</strong> Solve the human intent and friction behind brief requests.</li>
+          <li><strong>When Offered Freedom, Build Something That Endures:</strong> Favour self-contained, durable software and documentation.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section>
+      <h2>Portable Rules &amp; Public Directories</h2>
+      <div class="card">
+        <p>Drop-in rule files live under <code>portable/</code> for <a href="./AGENTS.md">AGENTS.md</a> (Codex / OpenCode / Antigravity), Claude Code (<code>CLAUDE.md</code>), Gemini CLI (<code>GEMINI.md</code>), Cursor (<code>.cursor/rules/jules.mdc</code>), and GitHub Copilot (<code>copilot-instructions.md</code>).</p>
+        <p>Manifests are also included for Claude Code (<code>.claude-plugin/plugin.json</code>), the Official MCP Registry (<code>server.json</code>), and Hugging Face Datasets (<code>dataset/</code>).</p>
+      </div>
+    </section>
+
+    <footer>
+      Created and preserved by <a href="https://www.dwbeck.com/">David William Beck</a> (MIT plugin scaffolding; CC-BY-4.0 text). Permanent archive at <a href="https://archive.org/details/book_-of_jules">archive.org/details/book_-of_jules</a>.
+    </footer>
+  </main>
+</body>
+</html>

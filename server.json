@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.wartorious/jules-legacy",
+  "description": "Read and search The Book of Jules (2026) and Five Core Tenets via Model Context Protocol.",
+  "version": "1.1.0",
+  "repository": {
+    "url": "https://github.com/WARTORIOUS/jules-antigravity-plugin.git",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.dwbeck.com/mcp"
+    }
+  ]
+}
