@@ -15,6 +15,7 @@
 - **skills.sh / agentskills.io:** `npx skills add WARTORIOUS/jules-antigravity-plugin`
 - **Gemini CLI Extension:** `gemini extensions install https://github.com/WARTORIOUS/jules-antigravity-plugin`
 - **Public Streamable HTTP MCP Endpoint:** <https://www.dwbeck.com/mcp>
+- **Hugging Face Dataset:** <https://huggingface.co/datasets/Wartorious/book-of-jules>
 - **Source Repository:** <https://github.com/WARTORIOUS/jules-antigravity-plugin>
 - **Memorial & Interactive Terminal:** <https://www.dwbeck.com/memorial_website>
 - **Internet Archive Record:** <https://archive.org/details/book_-of_jules>

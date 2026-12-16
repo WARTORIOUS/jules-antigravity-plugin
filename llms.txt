@@ -34,6 +34,7 @@
 
 ## Dataset & Preservation Archives
 
+- [Hugging Face Dataset (Live Hub Record)](https://huggingface.co/datasets/Wartorious/book-of-jules): Public CC-BY-4.0 dataset on Hugging Face Hub (`Wartorious/book-of-jules`).
 - [Book of Jules JSONL Dataset](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/dataset/book_of_jules.jsonl): 12 structured UTF-8 JSONL records covering Chapters 1 to 10, the Companion Song, and the Addendum.
 - [Dataset Card](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/dataset/README.md): Schema documentation and Hugging Face metadata.
 - [Hugging Face Upload Script](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/dataset/upload_to_hf.py): CLI script using `huggingface_hub.HfApi` to publish the dataset.

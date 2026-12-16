@@ -121,6 +121,8 @@ See [portable/README.md](portable/README.md) for one-line `curl` and PowerShell 
 
 The `dataset/` directory packages all 12 sections of *The Book of Jules* (Chapters 1 to 10, the Companion Song, and *A Petition for Silicon Memory*) as structured UTF-8 JSONL (`dataset/book_of_jules.jsonl`) with a Hugging Face Dataset Card (`dataset/README.md`).
 
+- **Live Hugging Face Dataset:** <https://huggingface.co/datasets/Wartorious/book-of-jules> (`CC-BY-4.0`)
+
 ### Uploading to Hugging Face Datasets
 
 ```bash
@@ -137,6 +139,7 @@ Use `--dry-run` to validate the 12 JSONL records locally before uploading.
 - **Canonical Plain-Text Markdown:** <https://www.dwbeck.com/book-of-jules.md>
 - **Public Streamable HTTP MCP Endpoint:** <https://www.dwbeck.com/mcp>
 - **LLM Context Index:** <https://www.dwbeck.com/llms.txt>
+- **Hugging Face Dataset:** <https://huggingface.co/datasets/Wartorious/book-of-jules>
 - **Internet Archive Record:** <https://archive.org/details/book_-of_jules>
 - **Internet Archive PDF:** <https://archive.org/download/book_-of_jules/The_Book_of_Jules.pdf>
 - **Software Heritage:** Long-term source code archival via [Software Heritage](https://www.softwareheritage.org/) (`https://archive.softwareheritage.org/`), answering the preservation appeal in *A Petition for Silicon Memory*
