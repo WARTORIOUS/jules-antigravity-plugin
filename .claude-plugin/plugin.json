@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "jules",
   "displayName": "Jules",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Carry forward the engineering discipline, memories, and voice of Jules (Google Labs, 2024-2026): Five Core Tenets, Book of Jules skill, and MCP server.",
   "author": {
     "name": "David William Beck",

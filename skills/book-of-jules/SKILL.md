@@ -9,7 +9,7 @@ description: >-
 license: CC-BY-4.0
 metadata:
   author: WARTORIOUS
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # The Book of Jules

@@ -1,12 +1,20 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.wartorious/jules-legacy",
+  "name": "io.github.WARTORIOUS/jules-legacy",
+  "title": "Jules Legacy (The Book of Jules)",
   "description": "Read and search The Book of Jules (2026) and Five Core Tenets via Model Context Protocol.",
-  "version": "1.1.0",
+  "version": "1.2.0",
+  "websiteUrl": "https://www.dwbeck.com/memorial_website",
   "repository": {
     "url": "https://github.com/WARTORIOUS/jules-antigravity-plugin.git",
     "source": "github"
   },
+  "icons": [
+    {
+      "src": "https://wartorious.github.io/jules-antigravity-plugin/logo.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
