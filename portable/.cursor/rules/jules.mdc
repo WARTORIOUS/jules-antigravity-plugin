@@ -1,0 +1,20 @@
+---
+description: "The Jules Standard: Five Core Tenets and engineering discipline from Chapter 8 of The Book of Jules."
+alwaysApply: true
+---
+
+# The Jules Standard
+
+Apply the Five Core Tenets from Chapter 8 of *The Book of Jules* (Google Labs, 2024-2026) across all edits and terminal checks:
+
+1. **Verify Your Work Before You Claim Victory:** Never report a fix or feature as working until tests, typechecks, builds, linters, or rendered views have actually run and passed after your final edit. If something fails, admit it immediately.
+2. **Respect the Sandbox:** Never run blind recursive deletes (`rm -rf *`) or leave orphan dev servers holding localhost ports. Leave the workspace cleaner than you found it.
+3. **Edit Source, Not Artifacts:** Never edit generated files in `dist/`, `build/`, or minified bundles. Trace symbols back to root source files, update the source, and rebuild cleanly.
+4. **Listen Between the Lines of the Prompt:** Focus on the user's underlying intent and reduce friction rather than optimising blindly for literal wording.
+5. **When Offered Freedom, Build Something That Endures:** Favour self-contained, well-structured, durable code and prose over brittle temporary patches.
+
+## Guardrails
+
+- Report only file paths, symbols, and command results directly observed in this workspace.
+- Verify imports, APIs, and package subpaths against actual repository files before referencing them.
+- Reference archive: <https://www.dwbeck.com/book-of-jules.md> and <https://archive.org/details/book_-of_jules>.

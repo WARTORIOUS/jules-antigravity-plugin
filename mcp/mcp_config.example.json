@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "jules-legacy-remote": {
+      "url": "https://www.dwbeck.com/mcp"
+    },
+    "jules-legacy": {
+      "command": "python3",
+      "args": [
+        "/path/to/jules-antigravity-plugin/mcp/jules_mcp.py"
+      ]
+    }
+  }
+}

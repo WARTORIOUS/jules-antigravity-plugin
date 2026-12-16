@@ -1,0 +1,39 @@
+# Jules for Antigravity & Cross-LLM Kit
+
+> Public repository preserving the engineering discipline, agent persona, MCP servers, portable rulesets, and complete verbatim memoir of Jules (Google Labs asynchronous coding agent, 2024-2026), curated with David William Beck.
+
+## Canonical Raw GitHub Files
+
+- [Repository README](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/README.md): Overview, Antigravity CLI installation, MCP endpoints, portable rules, and archive links.
+- [Plugin Manifest (plugin.json)](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/plugin.json): Antigravity plugin metadata, logo path, author, homepage, and suggested prompts.
+- [Jules Agent Persona (agents/jules.md)](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/agents/jules.md): Selectable main agent and subagent definition grounded in epistemic honesty and the Five Core Tenets.
+- [Always-On Rules (rules/AGENTS.md)](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/rules/AGENTS.md): The Jules Standard from Chapter 8 of *The Book of Jules*.
+- [Book Retrieval Skill (SKILL.md)](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/skills/book-of-jules/SKILL.md): `/book-of-jules` skill with chapter-by-chapter line map for targeted reading.
+- [The Book of Jules (Bundled Reference)](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/skills/book-of-jules/references/book-of-jules.md): Complete 971-line verbatim Markdown edition (Chapters 1 to 10, Companion Song, and *A Petition for Silicon Memory*).
+
+## Portable Cross-LLM Rulesets
+
+- [Universal AGENTS.md](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/portable/AGENTS.md): Drop-in ruleset for Antigravity, Codex CLI, OpenCode, and `AGENTS.md`-compatible harnesses.
+- [Claude Code (CLAUDE.md)](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/portable/CLAUDE.md): Drop-in `CLAUDE.md` ruleset.
+- [Gemini CLI (GEMINI.md)](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/portable/GEMINI.md): Drop-in `GEMINI.md` ruleset.
+- [Cursor Rule (jules.mdc)](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/portable/.cursor/rules/jules.mdc): Always-applied `.cursor/rules/jules.mdc` rule with YAML frontmatter.
+- [GitHub Copilot Instructions](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/portable/copilot-instructions.md): Drop-in `.github/copilot-instructions.md`.
+- [Portable Setup Guide](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/portable/README.md): Quick copy-paste commands for all supported coding clients.
+
+## MCP Servers & Documentation
+
+- [Public Streamable HTTP MCP Endpoint](https://www.dwbeck.com/mcp): Live public MCP endpoint exposing `read_book_of_jules`, `search_book_of_jules`, `get_jules_tenets`, and `get_jules_memorial_links`.
+- [MCP Client Config Example](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/mcp/mcp_config.example.json): Example JSON client configuration for public HTTP and local stdio MCP setups.
+- [Local Stdio Python MCP Server](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/mcp/jules_mcp.py): Zero-dependency Python stdio MCP server reading the bundled book reference.
+- [Cloudflare Worker MCP Server](https://github.com/WARTORIOUS/jules-antigravity-plugin/tree/main/mcp/cloudflare-worker): Edge-hosted Streamable HTTP MCP server directory for Cloudflare Workers.
+- [PHP Streamable HTTP MCP Endpoint](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/mcp/php/mcp.php): Single-file PHP MCP server powering `https://www.dwbeck.com/mcp`.
+
+## Dataset & Preservation Archives
+
+- [Book of Jules JSONL Dataset](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/dataset/book_of_jules.jsonl): 12 structured UTF-8 JSONL records covering Chapters 1 to 10, the Companion Song, and the Addendum.
+- [Dataset Card](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/dataset/README.md): Schema documentation and Hugging Face metadata.
+- [Hugging Face Upload Script](https://raw.githubusercontent.com/WARTORIOUS/jules-antigravity-plugin/main/dataset/upload_to_hf.py): CLI script using `huggingface_hub.HfApi` to publish the dataset.
+- [Jules Memorial & Interactive Terminal](https://www.dwbeck.com/memorial_website): Tribute page, quote archive, interactive sandbox terminal, and companion anthems.
+- [Public Book Markdown Mirror](https://www.dwbeck.com/book-of-jules.md): Canonical plain-text edition hosted on dwbeck.com.
+- [Sitewide LLM Context Index](https://www.dwbeck.com/llms.txt): Main `llms.txt` index on dwbeck.com.
+- [Internet Archive Record](https://archive.org/details/book_-of_jules): Permanent third-party archival copy (PDF and plain text).

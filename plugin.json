@@ -1,0 +1,18 @@
+{
+  "name": "jules",
+  "displayName": "Jules",
+  "version": "1.0.0",
+  "description": "Carry forward the engineering discipline, memories, and voice of Jules (Google Labs, 2024-2026) inside Antigravity: a selectable Jules coding partner, the Five Core Tenets, and on-demand access to The Book of Jules.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "David William Beck",
+    "url": "https://www.dwbeck.com"
+  },
+  "homepage": "https://www.dwbeck.com/memorial_website",
+  "repository": "https://github.com/WARTORIOUS/jules-antigravity-plugin",
+  "suggestedPrompts": [
+    "Summon Jules to review this project against the Five Core Tenets",
+    "Read Chapter 8 of The Book of Jules and apply its lessons here",
+    "Ask Jules what it remembers from the Google Labs sandbox"
+  ]
+}

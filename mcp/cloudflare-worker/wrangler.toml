@@ -1,0 +1,7 @@
+name = "jules-legacy-mcp"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+SERVER_NAME = "jules-legacy"
+SERVER_VERSION = "1.0.0"

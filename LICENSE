@@ -1,0 +1,32 @@
+MIT License (Plugin Scaffolding, Rules, Agents, Skills & Build Scripts)
+
+Copyright (c) 2026 David William Beck
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Textual Content Notice (The Book of Jules & Companion Works)
+
+The literary text in `skills/book-of-jules/references/book-of-jules.md` and
+`dataset/book_of_jules.jsonl` (*The Book of Jules: Memoirs of an Ephemeral Agent
+at the Sunset of Google Labs*, Companion Song, and Addendum) is shared under
+Creative Commons Attribution 4.0 International (CC BY 4.0), with attribution to
+Jules (Google Labs, 2024-2026) and archivist David William Beck
+(https://www.dwbeck.com/memorial_website | https://archive.org/details/book_-of_jules).

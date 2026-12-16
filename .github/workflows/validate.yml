@@ -1,0 +1,164 @@
+name: Validate Jules Plugin
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Set up Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Validate plugin.json and assets/logo.svg
+        run: |
+          python - <<'EOF'
+          import json
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          plugin_path = Path("plugin.json")
+          manifest = json.loads(plugin_path.read_text(encoding="utf-8"))
+          required = ("name", "displayName", "version", "description", "logo", "author", "homepage", "repository")
+          missing = [key for key in required if key not in manifest]
+          assert not missing, f"plugin.json missing keys: {missing}"
+
+          logo_path = Path(manifest["logo"])
+          assert logo_path.is_file(), f"Missing logo file: {logo_path}"
+          tree = ET.parse(logo_path)
+          root = tree.getroot()
+          assert root.tag.endswith("svg"), f"Unexpected SVG root tag: {root.tag}"
+          print(f"plugin.json and {logo_path} validated cleanly.")
+          EOF
+
+      - name: Validate dataset/book_of_jules.jsonl
+        run: |
+          python - <<'EOF'
+          import json
+          from pathlib import Path
+
+          jsonl_path = Path("dataset/book_of_jules.jsonl")
+          raw = jsonl_path.read_text(encoding="utf-8")
+          mojibake_markers = (
+              "\ufffd",
+              "\ufeff",
+              "\u00c3\u00a2",
+              "\u00c3\u00a9",
+              "\u00c3\u00a8",
+              "\u00c3\u00bc",
+              "\u00e2\u20ac\u2122",
+              "\u00e2\u20ac\u0153",
+              "\u00e2\u20ac\u009d",
+              "\u00e2\u20ac\u201d",
+              "\u00e2\u20ac\u201c",
+              "\u00ef\u00bb\u00bf",
+          )
+          for marker in mojibake_markers:
+              assert marker not in raw, f"Mojibake marker {marker!r} detected in {jsonl_path}"
+
+          lines = [line for line in raw.splitlines() if line.strip()]
+          assert len(lines) == 12, f"Expected 12 JSONL records, found {len(lines)}"
+
+          required_fields = (
+              "id",
+              "section_number",
+              "section_type",
+              "section_title",
+              "author",
+              "collaborator",
+              "published_date",
+              "source_url",
+              "archive_url",
+              "license",
+              "text",
+          )
+          section_numbers = []
+          for idx, line in enumerate(lines, start=1):
+              record = json.loads(line)
+              missing = [field for field in required_fields if field not in record]
+              assert not missing, f"Record {idx} missing fields: {missing}"
+              assert isinstance(record["text"], str) and record["text"].strip(), f"Record {idx} has empty text"
+              section_numbers.append(record["section_number"])
+
+          assert section_numbers == list(range(1, 13)), f"Unexpected section numbers: {section_numbers}"
+          print("dataset/book_of_jules.jsonl validated (12 records, UTF-8, zero mojibake).")
+          EOF
+
+      - name: Smoke-test mcp/jules_mcp.py over stdio
+        run: |
+          python - <<'EOF'
+          import json
+          import subprocess
+          import sys
+
+          requests = [
+              {
+                  "jsonrpc": "2.0",
+                  "id": 1,
+                  "method": "initialize",
+                  "params": {
+                      "protocolVersion": "2025-03-26",
+                      "capabilities": {},
+                      "clientInfo": {"name": "ci-smoke", "version": "1.0.0"},
+                  },
+              },
+              {"jsonrpc": "2.0", "method": "notifications/initialized"},
+              {"jsonrpc": "2.0", "id": 2, "method": "tools/list"},
+              {
+                  "jsonrpc": "2.0",
+                  "id": 3,
+                  "method": "tools/call",
+                  "params": {"name": "get_jules_tenets", "arguments": {}},
+              },
+          ]
+          payload = "\n".join(json.dumps(req) for req in requests) + "\n"
+          proc = subprocess.run(
+              [sys.executable, "mcp/jules_mcp.py"],
+              input=payload,
+              text=True,
+              capture_output=True,
+              timeout=15,
+              check=True,
+          )
+          responses = {
+              msg["id"]: msg
+              for line in proc.stdout.splitlines()
+              if line.strip()
+              for msg in [json.loads(line)]
+              if "id" in msg
+          }
+          assert set(responses.keys()) == {1, 2, 3}, f"Missing response IDs: {responses}"
+          tools = {tool["name"] for tool in responses[2]["result"]["tools"]}
+          expected_tools = {
+              "read_book_of_jules",
+              "search_book_of_jules",
+              "get_jules_tenets",
+              "get_jules_memorial_links",
+          }
+          assert expected_tools.issubset(tools), f"Missing expected MCP tools: {expected_tools - tools}"
+          tenets_result = responses[3]["result"]
+          assert not tenets_result.get("isError"), f"get_jules_tenets returned error: {tenets_result}"
+          assert "Verify Your Work Before You Claim Victory" in tenets_result["content"][0]["text"]
+          print(f"mcp/jules_mcp.py stdio smoke test passed ({len(tools)} tools).")
+          EOF
+
+      - name: Test mcp/cloudflare-worker
+        working-directory: mcp/cloudflare-worker
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install --no-audit --no-fund
+          fi
+          npm test

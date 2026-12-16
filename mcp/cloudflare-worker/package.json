@@ -1,0 +1,14 @@
+{
+  "name": "jules-legacy-mcp-worker",
+  "version": "1.0.0",
+  "description": "Zero-dependency Cloudflare Worker implementing Streamable HTTP MCP (2025-03-26) for The Book of Jules.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "bundle": "node scripts/bundle_book.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node test_worker.mjs"
+  },
+  "license": "MIT"
+}

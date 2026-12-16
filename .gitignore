@@ -1,0 +1,14 @@
+# Dependencies & package caches
+node_modules/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Cloudflare Workers / Wrangler local state
+.wrangler/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
